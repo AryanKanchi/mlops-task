@@ -1,0 +1,14 @@
+2026-06-11T20:10:40 | INFO     | ============================================================
+2026-06-11T20:10:40 | INFO     | MLOps pipeline job started
+2026-06-11T20:10:40 | INFO     | Args — input='data.csv', config='config.yaml', output='metrics.json', log='run.log'
+2026-06-11T20:10:40 | INFO     | Config loaded and validated — seed=42, window=5, version='v1'
+2026-06-11T20:10:40 | INFO     | Random seed set to 42 (numpy)
+2026-06-11T20:10:40 | INFO     | Dataset loaded — 10,000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd'], close range: [41939.2800, 50949.1600]
+2026-06-11T20:10:40 | INFO     | Computing rolling mean …
+2026-06-11T20:10:40 | INFO     | Rolling mean computed — window=5, valid rows=9,996, NaN rows (warm-up)=4 (first 4 rows excluded)
+2026-06-11T20:10:40 | INFO     | Generating binary signal …
+2026-06-11T20:10:40 | INFO     | Signal generated — bullish(1)=4,989, bearish/warmup(0)=5,011, total=10,000
+2026-06-11T20:10:40 | INFO     | Metrics — rows_processed=10,000, signal_rate=0.4989, latency_ms=26
+2026-06-11T20:10:40 | INFO     | Metrics written → metrics.json
+2026-06-11T20:10:40 | INFO     | Job finished — status=success
+2026-06-11T20:10:40 | INFO     | ============================================================
